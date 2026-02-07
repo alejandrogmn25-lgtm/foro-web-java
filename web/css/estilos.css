@@ -1,0 +1,283 @@
+/* ===== BASE ===== */
+*{ box-sizing: border-box; }
+
+body{
+  margin: 0;
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  min-height: 100vh;
+  background:
+    linear-gradient(rgba(2,6,23,0.75), rgba(2,6,23,0.75)),
+    url("../img/fondo.jpg") no-repeat center center fixed;
+  background-size: cover;
+  color: white;
+}
+
+a{ color: inherit; }
+
+/* ===== NAVBAR PRO ===== */
+.nav{
+  width: min(1100px, 92vw);
+  margin: 18px auto 0;
+  padding: 14px 16px;
+  border-radius: 16px;
+  background: rgba(15,23,42,.55);
+  border: 1px solid rgba(255,255,255,.08);
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 14px 40px rgba(0,0,0,.25);
+}
+
+.nav-left{ display:flex; align-items:baseline; gap:10px; }
+.logo{ font-weight: 900; letter-spacing:.4px; }
+.tag{ opacity:.7; font-size: 13px; }
+
+.nav-right{ display:flex; gap:10px; flex-wrap: wrap; }
+
+.nav-link{
+  text-decoration:none;
+  color: rgba(255,255,255,.92);
+  font-weight: 900;
+  font-size: 14px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid rgba(255,255,255,.10);
+  background: rgba(255,255,255,.06);
+  transition:.15s ease;
+}
+.nav-link:hover{ transform: translateY(-1px); background: rgba(255,255,255,.10); }
+
+.nav-link.active{
+  border-color: rgba(59,130,246,.45);
+  background: rgba(59,130,246,.16);
+}
+
+.nav-link.danger{
+  background: rgba(239,68,68,.18);
+  border-color: rgba(239,68,68,.25);
+  color: rgba(254,202,202,1);
+}
+.nav-link.danger:hover{ background: rgba(239,68,68,.25); }
+
+/* ===== LAYOUT CENTRADO ===== */
+.page{
+  min-height: 100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding: 28px 12px;
+}
+
+
+/* ===== CARD + BORDE DEGRADADO ===== */
+.card{
+  width: min(720px, 92vw);
+  padding: 22px;
+  border-radius: 18px;
+  background: rgba(15, 23, 42, .55);
+  backdrop-filter: blur(14px);
+  box-shadow: 0 18px 50px rgba(0,0,0,.45);
+  position: relative;
+}
+
+.gradient-border::before{
+  content:"";
+  position:absolute;
+  inset:-1px;
+  border-radius: 18px;
+  padding: 1px;
+  background: linear-gradient(135deg,
+    rgba(59,130,246,.85),
+    rgba(147,51,234,.75),
+    rgba(34,197,94,.55)
+  );
+  -webkit-mask:
+    linear-gradient(#000 0 0) content-box,
+    linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events:none;
+}
+
+.card-head{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:16px;
+}
+
+.title{
+  margin:0;
+  font-size: 34px;
+  font-weight: 900;
+  letter-spacing: .2px;
+}
+
+.subtitle{
+  margin: 6px 0 0 0;
+  opacity: .75;
+}
+
+.divider{
+  height:1px;
+  background: rgba(255,255,255,.12);
+  margin: 16px 0;
+}
+
+/* ===== BADGE ONLINE ===== */
+.badge{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  padding: 10px 12px;
+  border-radius: 999px;
+  background: rgba(255,255,255,.06);
+  border: 1px solid rgba(255,255,255,.10);
+  font-weight: 800;
+  opacity: .95;
+}
+
+.dot{
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #22c55e;
+  box-shadow: 0 0 0 6px rgba(34,197,94,.16);
+}
+
+/* ===== CUADROS (TILES) ===== */
+.grid-2{
+  display:grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+@media (max-width: 640px){
+  .grid-2{ grid-template-columns: 1fr; }
+}
+
+.tile{
+  padding: 14px 14px 16px;
+  border-radius: 14px;
+  background: rgba(255,255,255,.06);
+  border: 1px solid rgba(255,255,255,.10);
+}
+
+.tile-label{
+  font-size: 12px;
+  letter-spacing: .6px;
+  text-transform: uppercase;
+  opacity: .75;
+  margin-bottom: 6px;
+}
+
+.tile-value{
+  font-size: 18px;
+  font-weight: 900;
+}
+
+/* ===== BOTONES ===== */
+.actions{
+  display:flex;
+  gap: 12px;
+  margin-top: 18px;
+  flex-wrap: wrap;
+}
+
+.btn{
+  display:inline-flex;
+  justify-content:center;
+  align-items:center;
+  text-decoration:none;
+  padding: 12px 14px;
+  border-radius: 14px;
+  font-weight: 900;
+  border: 1px solid transparent;
+  min-width: 140px;
+}
+
+.btn.primary{
+  background: linear-gradient(135deg, rgba(59,130,246,1), rgba(147,51,234,1));
+  color: white;
+  box-shadow: 0 14px 30px rgba(59,130,246,.22);
+}
+.btn.primary:hover{ transform: translateY(-1px); }
+
+.btn.ghost{
+  background: rgba(255,255,255,.06);
+  border: 1px solid rgba(255,255,255,.12);
+  color: rgba(255,255,255,.92);
+}
+.btn.ghost:hover{ background: rgba(255,255,255,.10); }
+
+/* ===== LOGIN / REGISTRO (caja) ===== */
+.login-box{
+  width: min(420px, 92vw);
+  padding: 26px;
+  border-radius: 18px;
+  background: rgba(15, 23, 42, .55);
+  backdrop-filter: blur(14px);
+  box-shadow: 0 18px 50px rgba(0,0,0,.45);
+}
+
+
+.login-box h2{
+  margin: 0 0 12px 0;
+  font-size: 30px;
+  font-weight: 900;
+  text-align: center;
+}
+
+.login-box label{
+  display:block;
+  margin-top: 14px;
+  font-weight: 700;
+}
+
+.login-box input{
+  width: 100%;
+  padding: 11px;
+  margin-top: 6px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  background: #eef2ff;
+}
+
+.login-box button{
+  width: 100%;
+  margin-top: 18px;
+  padding: 12px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(135deg, rgba(59,130,246,1), rgba(147,51,234,1));
+  color: white;
+  cursor: pointer;
+  font-weight: 900;
+}
+.login-box button:hover{ filter: brightness(1.05); }
+
+.error{
+  color: #fecaca;
+  background: rgba(239,68,68,.18);
+  border: 1px solid rgba(239,68,68,.25);
+  padding: 10px 12px;
+  border-radius: 12px;
+  text-align: center;
+  margin: 10px 0 4px;
+}
+
+.helper{
+  text-align:center;
+  margin-top: 14px;
+  font-size: 14px;
+  color: rgba(255,255,255,.75);
+}
+
+.helper a{
+  color: #7aa2ff;
+  font-weight: 800;
+  text-decoration: none;
+}
+.helper a:hover{ text-decoration: underline; }

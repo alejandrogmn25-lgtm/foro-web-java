@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/aleja/Documents/NetBeansProjects/ForoWebJava/web/foro.jsp</file>
+            <file>file:/C:/Users/aleja/Documents/NetBeansProjects/ForoWebJava/src/java/dao/TemaDAO.java</file>
+            <file>file:/C:/Users/aleja/Documents/NetBeansProjects/ForoWebJava/web/index.html</file>
+            <file>file:/C:/Users/aleja/Documents/NetBeansProjects/ForoWebJava/web/registro.jsp</file>
+            <file>file:/C:/Users/aleja/Documents/NetBeansProjects/ForoWebJava/src/java/util/ConexionBD.java</file>
+            <file>file:/C:/Users/aleja/Documents/NetBeansProjects/ForoWebJava/web/login.jsp</file>
+            <file>file:/C:/Users/aleja/Documents/NetBeansProjects/ForoWebJava/src/java/controlador/CrearTemaServlet.java</file>
+            <file>file:/C:/Users/aleja/Documents/NetBeansProjects/ForoWebJava/src/java/modelo/Tema.java</file>
+            <file>file:/C:/Users/aleja/Documents/NetBeansProjects/ForoWebJava/src/java/controlador/LogoutServlet.java</file>
+            <file>file:/C:/Users/aleja/Documents/NetBeansProjects/ForoWebJava/web/tema.jsp</file>
+            <file>file:/C:/Users/aleja/Documents/NetBeansProjects/ForoWebJava/web/css/estilos.css</file>
+            <file>file:/C:/Users/aleja/Documents/NetBeansProjects/ForoWebJava/src/java/util/PruebaConexion.java</file>
+            <file>file:/C:/Users/aleja/Documents/NetBeansProjects/ForoWebJava/src/java/modelo/Mensaje.java</file>
+            <file>file:/C:/Users/aleja/Documents/NetBeansProjects/ForoWebJava/src/java/controlador/ForoServlet.java</file>
+            <file>file:/C:/Users/aleja/Documents/NetBeansProjects/ForoWebJava/src/java/controlador/RegistroServlet.java</file>
+            <file>file:/C:/Users/aleja/Documents/NetBeansProjects/ForoWebJava/src/java/dao/MensajeDAO.java</file>
+            <file>file:/C:/Users/aleja/Documents/NetBeansProjects/ForoWebJava/src/java/controlador/TemaServlet.java</file>
+            <file>file:/C:/Users/aleja/Documents/NetBeansProjects/ForoWebJava/src/java/modelo/Usuario.java</file>
+            <file>file:/C:/Users/aleja/Documents/NetBeansProjects/ForoWebJava/web/perfil.jsp</file>
+            <file>file:/C:/Users/aleja/Documents/NetBeansProjects/ForoWebJava/src/java/dao/UsuarioDAO.java</file>
+            <file>file:/C:/Users/aleja/Documents/NetBeansProjects/ForoWebJava/src/java/controlador/LoginServlet.java</file>
+            <file>file:/C:/Users/aleja/Documents/NetBeansProjects/ForoWebJava/src/java/util/Seguridad.java</file>
+            <file>file:/C:/Users/aleja/Documents/NetBeansProjects/ForoWebJava/web/crear_tema.jsp</file>
+        </group>
+    </open-files>
+</project-private>
